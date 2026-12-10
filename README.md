@@ -17,3 +17,7 @@ Development baseline; no deployed network, partnerships, or production verificat
 Official project domain: [qevane.com](https://qevane.com).
 
 [Developer portal source](https://github.com/tryqevanedevs/Qevane-docs) · Intended hostname: `docs.qevane.com` (activation pending).
+
+## Rust integrity engine
+
+The `rust/` crate reproduces canonical JSON and SHA-256 for the safe-integer, valid-Unicode subset of the v1 format. Floating-point values and integers outside the interoperable range are rejected intentionally. Run `cd rust && cargo test`, or pipe a JSON payload to `cargo run --quiet`. The checked-in synthetic capsule is shared with the engineering hub. This is not a full Rust replacement for the JavaScript core or a proof engine. Direct crate versions are pinned; a Cargo lockfile has not yet been checked in.

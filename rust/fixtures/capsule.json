@@ -1,0 +1,31 @@
+{
+  "payload": {
+    "format": "qevane.state-capsule/1",
+    "source": "synthetic-fixture",
+    "block": {
+      "number": 42,
+      "date": "2023-11-14 22:13",
+      "protocol": "Network blocks",
+      "authenticated": false,
+      "hash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "timestamp": 1700000000000,
+      "stateRoot": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "receiptsRoot": "0xcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "chainId": 1
+    },
+    "scope": [
+      "state"
+    ],
+    "coverage": {
+      "completeness": "selected fields only",
+      "chainWitnesses": false
+    },
+    "state": {
+      "transactionCount": 2,
+      "gasUsed": 100,
+      "gasLimit": 200
+    }
+  },
+  "algorithm": "SHA-256",
+  "integrity": "df3bd90324db9c6873c9c6b5a0a45d612476a9db80d789828cf915ea8db2781b"
+}
